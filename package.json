@@ -1,0 +1,27 @@
+{
+  "name": "business-first-principles",
+  "version": "1.0.0",
+  "description": "A Claude skill that applies first principles thinking to business ideas, products, costs, pricing and decisions.",
+  "bin": {
+    "business-first-principles": "bin/install.js"
+  },
+  "files": [
+    "bin/",
+    "skills/",
+    "README.md",
+    "SOURCES.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=16.7"
+  },
+  "keywords": [
+    "claude",
+    "claude-skill",
+    "claude-code",
+    "first-principles",
+    "business",
+    "strategy"
+  ],
+  "license": "MIT"
+}
