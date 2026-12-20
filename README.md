@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="assets/header.svg" alt="Business First Principles: break it down to facts, build it back up, act" width="100%">
+</p>
+
 # Business First Principles — a Claude skill
 
 A skill that makes Claude reason from first principles about business ideas, products, costs, pricing, strategy and decisions, instead of by analogy or assumption.

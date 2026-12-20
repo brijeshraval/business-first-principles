@@ -1,0 +1,83 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="420" viewBox="0 0 1280 420" role="img" aria-labelledby="title desc">
+  <title id="title">Business First Principles</title>
+  <desc id="desc">Scattered blocks on the left, some marked with question marks, are rebuilt into a neat stack on the right. Text: Break it down to facts. Build it back up. Act.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0b1220"/>
+      <stop offset="1" stop-color="#1b2540"/>
+    </linearGradient>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M32 0H0V32" fill="none" stroke="#ffffff" stroke-opacity="0.05" stroke-width="1"/>
+    </pattern>
+    <linearGradient id="warm" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#f5a35c"/>
+      <stop offset="1" stop-color="#d9773a"/>
+    </linearGradient>
+    <linearGradient id="cool" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#5eead4"/>
+      <stop offset="1" stop-color="#14b8a6"/>
+    </linearGradient>
+    <linearGradient id="title" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#f8fafc"/>
+      <stop offset="1" stop-color="#cbd5e1"/>
+    </linearGradient>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M0 0L10 5L0 10z" fill="#94a3b8"/>
+    </marker>
+  </defs>
+
+  <rect width="1280" height="420" fill="url(#bg)"/>
+  <rect width="1280" height="420" fill="url(#grid)"/>
+
+  <!-- Left: scattered pieces, some still assumptions -->
+  <g font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-weight="700" text-anchor="middle">
+    <g transform="translate(92 92) rotate(-14)">
+      <rect width="78" height="52" rx="8" fill="url(#warm)" opacity="0.95"/>
+    </g>
+    <g transform="translate(190 70) rotate(11)">
+      <rect width="64" height="64" rx="8" fill="none" stroke="#f5a35c" stroke-width="3" stroke-dasharray="7 6"/>
+      <text x="32" y="43" font-size="30" fill="#f5a35c">?</text>
+    </g>
+    <g transform="translate(70 200) rotate(8)">
+      <rect width="96" height="50" rx="8" fill="url(#warm)" opacity="0.8"/>
+    </g>
+    <g transform="translate(196 186) rotate(-20)">
+      <rect width="58" height="58" rx="8" fill="url(#warm)"/>
+    </g>
+    <g transform="translate(120 286) rotate(-6)">
+      <rect width="70" height="56" rx="8" fill="none" stroke="#f5a35c" stroke-width="3" stroke-dasharray="7 6"/>
+      <text x="35" y="39" font-size="28" fill="#f5a35c">?</text>
+    </g>
+    <g transform="translate(226 300) rotate(16)">
+      <rect width="52" height="40" rx="7" fill="url(#warm)" opacity="0.7"/>
+    </g>
+  </g>
+
+  <!-- Right: rebuilt from verified pieces -->
+  <g>
+    <rect x="1000" y="312" width="200" height="50" rx="8" fill="url(#cool)"/>
+    <rect x="1024" y="256" width="152" height="50" rx="8" fill="url(#cool)" opacity="0.9"/>
+    <rect x="1050" y="200" width="100" height="50" rx="8" fill="url(#cool)" opacity="0.8"/>
+    <rect x="1074" y="144" width="52" height="50" rx="8" fill="url(#cool)" opacity="0.7"/>
+    <path d="M1086 170l10 10l18-20" fill="none" stroke="#0b1220" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+
+  <!-- Centre text -->
+  <g font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" text-anchor="middle">
+    <text x="640" y="104" font-size="16" font-weight="600" letter-spacing="4" fill="#5eead4">A CLAUDE SKILL</text>
+    <text x="640" y="172" font-size="58" font-weight="800" fill="url(#title)">Business First Principles</text>
+    <text x="640" y="222" font-size="24" font-weight="500" fill="#cbd5e1">Break it down to facts. Build it back up. Act.</text>
+  </g>
+
+  <!-- Method chips -->
+  <g font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="17" font-weight="600" text-anchor="middle">
+    <rect x="388" y="286" width="140" height="42" rx="21" fill="#f5a35c" fill-opacity="0.14" stroke="#f5a35c" stroke-opacity="0.6"/>
+    <text x="458" y="313" fill="#f8c79a">Decompose</text>
+    <line x1="536" y1="307" x2="566" y2="307" stroke="#94a3b8" stroke-width="2" marker-end="url(#arrow)"/>
+    <rect x="574" y="286" width="132" height="42" rx="21" fill="#e2e8f0" fill-opacity="0.08" stroke="#e2e8f0" stroke-opacity="0.45"/>
+    <text x="640" y="313" fill="#e2e8f0">Verify</text>
+    <line x1="714" y1="307" x2="744" y2="307" stroke="#94a3b8" stroke-width="2" marker-end="url(#arrow)"/>
+    <rect x="752" y="286" width="140" height="42" rx="21" fill="#5eead4" fill-opacity="0.12" stroke="#5eead4" stroke-opacity="0.6"/>
+    <text x="822" y="313" fill="#99f6e4">Rebuild</text>
+  </g>
+</svg>
